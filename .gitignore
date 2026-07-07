@@ -1,0 +1,12 @@
+node_modules
+dist
+logs
+*.log
+npm-debug.log*
+package-lock.json
+*.tsbuildinfo
+.npm
+.eslintcache
+.env
+.env.local
+.DS_Store
